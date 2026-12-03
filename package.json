@@ -7,8 +7,11 @@
     "start": "node index.js"
   },
   "dependencies": {
-    "@whiskeysockets/baileys": "^6.7.8",
-    "pino": "^9.0.0",
-    "express": "^4.19.2"
+    "baileys": "6.7.9",
+    "pino": "9.0.0",
+    "express": "4.19.2"
+  },
+  "overrides": {
+    "libsignal": "npm:libsignal-node@2.0.1"
   }
 }
