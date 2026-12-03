@@ -1,0 +1,14 @@
+{
+  "name": "ahmed-smart-whatsapp-bot",
+  "version": "2.0.0",
+  "description": "مساعد أحمد الذكي للواتساب بدون API",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.8",
+    "pino": "^9.0.0",
+    "express": "^4.19.2"
+  }
+}
