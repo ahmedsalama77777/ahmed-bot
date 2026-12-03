@@ -1,17 +1,13 @@
 {
-  "name": "ahmed-smart-whatsapp-bot",
-  "version": "2.0.0",
-  "description": "مساعد أحمد الذكي للواتساب بدون API",
+  "name": "ahmed-bot",
+  "version": "1.0.0",
   "main": "index.js",
   "scripts": {
     "start": "node index.js"
   },
   "dependencies": {
-    "baileys": "6.7.9",
-    "pino": "9.0.0",
-    "express": "4.19.2"
-  },
-  "overrides": {
-    "libsignal": "npm:libsignal-node@2.0.1"
+    "@whiskeysockets/baileys": "^6.7.9",
+    "express": "^4.19.2",
+    "pino": "^9.0.0"
   }
 }
